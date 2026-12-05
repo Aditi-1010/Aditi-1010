@@ -19,7 +19,7 @@ I enjoy solving problems, building software applications, and exploring practica
 - **Languages:** C++, Python, JavaScript
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** Node.js, Express.js, FastAPI
-- **Databases:** MongoDB
+- **Databases:** MongoDB, MySQL
 - **Core Subjects:** DSA, OOP, DBMS, Computer Networks
 - **AI/ML:** NLP, TF-IDF, Machine Learning fundamentals
 
